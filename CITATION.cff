@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this work if you use the mathematical results or Lean proofs."
+type: software
+title: "First negative terms of rational linear recurrences"
+authors:
+  - family-names: "Kiser"
+    given-names: "Cory"
+version: "0.6.0"
+date-released: "2026-12-20"
+url: "https://github.com/corykiser/recurrence-lean"
+repository-code: "https://github.com/corykiser/recurrence-lean"
+license: BSD-3-Clause-Attribution

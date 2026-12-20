@@ -49,3 +49,11 @@ lake build
 - Ouaknine and Worrell, [Positivity Problems for Low-Order Linear Recurrence Sequences](https://arxiv.org/abs/1307.2779)
 - Waldschmidt, [Open Diophantine Problems](https://webusers.imj-prg.fr/~michel.waldschmidt/articles/pdf/ODP-MoscowMathJ.pdf#page=44), Conjecture 4.14(1)
 - Vahanwala, [Skolem and Positivity Completeness of Ergodic Markov Chains](https://arxiv.org/abs/2305.04881)
+
+## License and citation
+
+The original Lean proofs and documentation are available under [BSD with Attribution](LICENSE). You may use and modify them for any purpose, including commercial use. If you redistribute them, with or without changes, you must retain the acknowledgment in clause 4 and follow the other license terms. Dependencies keep their own licenses.
+
+If you use these results in a paper, please [cite this work](CITATION.cff).
+
+> Cory Kiser (2026). *First negative terms of rational linear recurrences* (version 0.6.0). [GitHub](https://github.com/corykiser/recurrence-lean).
